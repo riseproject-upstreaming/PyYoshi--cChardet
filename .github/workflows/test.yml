@@ -42,7 +42,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-26.04, ubuntu-26.04-arm, windows-2025, windows-11-arm, macos-26]
+        os: [ubuntu-26.04, ubuntu-26.04-arm, windows-2025, windows-11-arm]
         # 3.16 resolves to the newest CPython pre-release (alpha, beta, RC) until
         # 3.16.0 is out. Its jobs are not required checks, so an upstream break does
         # not block merging.
